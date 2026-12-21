@@ -1,0 +1,17 @@
+{
+  "name": "Data::GroupBreaks",
+  "auth": "zef:poyeshsoftware",
+  "version": "0.1.0",
+  "api": "1",
+  "description": "Find noncontiguous keys in ordered reports and return bounded row-level diagnostics.",
+  "source-url": "https://github.com/poyeshsoftware/raku-group-breaks.git",
+  "authors": ["poyeshsoftware"],
+  "license": "MIT",
+  "perl": "6.d",
+  "provides": {"Data::GroupBreaks": "lib/Data/GroupBreaks.rakumod"},
+  "depends": [],
+  "test-depends": [],
+  "build-depends": [],
+  "resources": [],
+  "tags": ["data", "validation", "reports"]
+}
